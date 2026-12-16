@@ -1,6 +1,6 @@
 # ⚔️ Quest Manager — Lucis Caelum
 
-Aplikasi web berbasis Laravel untuk mengelola papan misi (*Quest Board*), pengajuan dan persetujuan quest anggota guild, kuota pemain (*maksimal 4 pemain per misi*), serta manajemen member dan admin guild **Lucis Caelum**.
+Aplikasi web berbasis Laravel untuk mengelola papan misi (*Quest Board*), pengajuan dan persetujuan quest anggota guild, serta manajemen member dan admin guild **Lucis Caelum**.
 
 ---
 
