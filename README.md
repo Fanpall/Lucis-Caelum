@@ -55,11 +55,10 @@ Sebelum memulai instalasi, pastikan perangkatmu sudah terpasang:
    ```env
    APP_TIMEZONE=Asia/Jakarta
    
-   ADMIN_USERNAME=admin
-   ADMIN_PASSWORD=password123
+   ADMIN_USERNAME=
+   ADMIN_PASSWORD=
    ```
 
-   *(Ganti `ADMIN_USERNAME` dan `ADMIN_PASSWORD` sesuai kebutuhan).*
 
 7. **Jalankan Migrasi Database**
 
